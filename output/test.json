@@ -1,0 +1,21 @@
+{
+  "file name" : "test.pdf",
+  "number of pages" : 1,
+  "author" : "Evangelos Vlachogiannis",
+  "title" : null,
+  "creation date" : "D:20070223175637+02'00'",
+  "modification date" : null,
+  "kids" : [ {
+    "type" : "heading",
+    "pdfua_tag" : "H1",
+    "id" : 1,
+    "level" : "Doctitle",
+    "page number" : 1,
+    "bounding box" : [ 56.8, 754.688, 180.211, 772.675 ],
+    "heading level" : 1,
+    "font" : "Arial-BoldMT",
+    "font size" : 16.1,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "Dummy PDF file"
+  } ]
+}
